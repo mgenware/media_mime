@@ -201,6 +201,8 @@ const _dict = {
   'tif': 'image/tiff',
   'tiff': 'image/tiff',
   'ts': 'video/mp2t',
+  'tsa': 'video/mp2t',
+  'tsv': 'video/mp2t',
   'viv': 'video/vnd.vivo',
   'vob': 'video/dvd',
   'wav': 'audio/vnd.wav',
